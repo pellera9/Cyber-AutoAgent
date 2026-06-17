@@ -36,7 +36,7 @@ dependencies = [
     "botocore>=1.39.10",
     "faiss-cpu",
     "ollama>=0.1.0",
-    "requests>=2.25.0",
+    "requests>=2.33.0",
     "opensearch-py",
     "opentelemetry-api",
     "opentelemetry-sdk",
